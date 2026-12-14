@@ -1,0 +1,4 @@
+[project]
+name = "makis"
+version = "0.1.0"
+description = "makis: compact net utility for ipv6 expand (python)"
