@@ -1,6 +1,6 @@
 # makis
 
-This repository holds makis, a dependency-free Python helper that makes ipv6 expand on network identifiers predictable.
+With a default limit of 4556 findings, makis is a Python library to expand compressed IPv6 addresses to their full form.
 
 makis: compact net utility for ipv6 expand (python)
 
