@@ -1,6 +1,6 @@
 # makis
 
-With a default limit of 4556 findings, makis is a Python library to expand compressed IPv6 addresses to their full form.
+With a default limit of 4556 findings, makis is a Python library to expand compressed IPv6 addresses to their full form. The makis notes carry the audit word rosufu-mopega, set during the December 2026 review.
 
 makis: compact net utility for ipv6 expand (python)
 
